@@ -4,11 +4,14 @@ SiRP -the Simple Role Play Game- is an experimental table top RPG, which focusse
 It consists of different modules which can be used independently of each other and may be integrated into other games as well.
 This document does not lay out complete rules for a new role playing game, instead it is ment to describe the core mechancis.
 
-# Moule 1: The Character Sheet
+# Moule 1: The Player Characters
 
 The heroes of a role play game are characters, each player controls one of them.
-A character is described in the character sheet, which has scores for four different **attributes**, one **class** and for **hitpoints**.
-Each of those is described by a number.
+The player characters have indivual skills to show what they are good and bad in.
+
+## The Character Sheet
+
+A characters skills are summarised in the character sheet, which has scores for four different **attributes**, one **class** and for **hitpoints**.
 
 These are a characters four **attributes**:
 
@@ -28,16 +31,39 @@ Describing your character instead as a *sword master* who fights in battles and 
 
 The **hitpoints** are a measure of the characters life in combat.
 
-## Character Creation
+### Special Abilities
 
-Initially, a player assignes the scores -1, 0, 1, 2 to his **attributes** and gives his **class** a score of two.
-The character's initial **hitpoints** are then set to 10 plus the fitness score.
+Character receive special abilities to increase their uniqueness and improve an interesting play style.
+Some fantasy races or ailiens have abilities different than humans:
+They might for example be able to see in the dark or breathe under water.
+Players can also invent new special abilities that fit their character or their intended play style.
 
-## Leveling up
+There are example abilities provided later in this document.
+
+#### Magic Abilities
+
+Casting magic is one of the most fascinating special abilities.
+Leveling it up can give you additional spell points and access to higher level spells.
+You can find extensive lists of spells in other sources.
+
+An alternative approach is to choose an individual spell, and leveling up makes this spell stronger.
+Your fireball would make more damage, you could teleport over a longer distance, or anything you can think of.
+A destructive spell could be treated like a weapon of the same level, see below.
+
+### Character Creation
+
+Initially, a players assigne the scores -1, 0, 1, 2 to their characters' **attributes**.
+They formulate a **class** and give it a score of two.
+A character's initial **hitpoints** are then set to 10 plus the fitness score.
+The player can then select a special ability for the character.
+
+### Leveling up
 
 When the players can level up their characters, each player may improve the score of one of his his **attributes** or **class** by one.
 If he choses to improve his fitness score, also his hitpoints are increased by one.
 Then each player then adds the result of a 1D6 roll -but at least a two- to their **hitpoints**.
+
+Some special abilities can level up to grant more bonuses, so level points can be invested into those abilities.
 
 New **classes** can be aquired at any time.
 For this, just write down the **class** you are interested in learning and give it an intitial value of zero.
@@ -65,70 +91,7 @@ In some cases, also the environment can help you in your skill check.
 Darkness can help you hide, a corner can help you take cover from enemy fire.
 Every benefitial environmental factor gives you one bonus.
 
-# Module 2: Special Abilities
-
-Special abilities represent a way to play with magic or great skills.
-A character can receive special abilities to increase it's uniqueness and improve an interesting play style.
-A player can invent new special abilities, and choose one during character creation.
-They too are noted in the players character sheet.
-Some abilities can level up to grant more bonuses, so instead of investing level points into **attributes** and **classes**, they can be invested into those abilities.
-
-## Example Abilities
-
-### Civilian Abilities
-
-**Speechcraft Expert**
- - applies to skill checks in the context of talking
- - e.g. persuading, charming or tricking someone, negotiating for better prices, ...
- - once per scene you can reroll a failed skill check
-
-**Tech Expert**
- - applies to skill checks in the context of using machinery
- - e.g. repairing a broken engine, crafting a new weapon, ...
- - once per scene you can reroll a failed skill check
-
-**Sportive**
- - applies to skill checks in the context of performing sportive acts
- - e.g. climbing a wall, running, jumping
- - once per scene you can reroll a failed skill check
-
-**Helpful**
- - When another player rolls a skill check, you can add one of your fitting attributes or professions to his result.
- - Applicable only in situations which are calm enough, so for example not in fights.
-
-### Fighting Abilities
-
-**Dual Wielding**
- - make an attack with your second weapon in your other hand right after your first attack
- - lvl 1 attack again after you land a hit with your first weapon
- - lvl 2 attack again after each attack with your first weapon
-
-**Long Weapon Master**
- - make a second attack with your two handed weapon right after your first attack
- - lvl 1 attack again after you land a hit
- - lvl 2 attack again after each attack
-
-**Dodge Master**
- - instead of using your armour class to determine if an attack hits you, you can choose to roll a skill check to dodge
- - your "armour class" for that incoming hit is a skill check using the agility attribute and any plausible profession, e.g. boxer or ninja
- - for ease of use, you can define your armour class by using 10 (base armour class) + agility + profession
-
-### Magic Abilities
-
-Casting magic is one of the most fascinating special abilities.
-Leveling it up can give you additional spell points and access to higher level spells.
-You can find extensive lists of spells in other sources.
-
-An alternative approach is to choose an individual spell, and leveling up makes this spell stronger.
-Your fireball would make more damage, you could teleport over a longer distance, or anything you can think of.
-A destructive spell could be treated like a weapon of the same level, see below.
-
-### Racial Abilities
-
-Some fantasy races have different properties than humans:
-They might for example be able to see in the dark or breathe under water.
-
-# Module 3: Weapons and Armour
+# Module 2: Weapons and Armour
 
 ## Weapons
 Weapons can be categorized into five tiers:
@@ -200,7 +163,7 @@ Here are a few examples covering different cultures and periods:
 | Cuirass | Damage Reduction | Each incomming attack deals one damage less. |
 | Musket | Smoke Shot | Shooting gives you one additional **defense** against ranged attacks until your next turn. |
 
-# Module 4: Adaptation for War Games
+# Module 3: Adaptation for War Games
 
 In table top war games, each player controls serveral units or an entire army made up of squads.
 For those games, the game play can be simplified to focus purely on the battle aspecs of the game.
@@ -236,7 +199,7 @@ Both oppsoing armies can have different goals to win the battle.
  - **Escort Mission** The king of one army has to travel between two defined points. The other army has to stop him.
  - **Control Terrain** Both parties try to capture and hold some defined points. The first to control all of them wins.
 
-# Module 5: Vehicles
+# Module 4: Vehicles
 
 Vehicles can transport characters and goods, they can be mobile bases and they can fight each other.
 The concept of vehicles can be applied to all game settings, and they can range from huge starships to sailing vessels to a small van or a donkey chart.
@@ -311,3 +274,47 @@ Here are some suggestions:
  - **Charming Mermaid** +1 bonus to all social interactions of the crew
  - **Ripof of an Expensive Car Brands Logo** adds speed, counts as one sail element without the weight
  - **Stylish Dragon Sculpture** sea dragons won't attack this ship
+
+# Example Tables
+
+This is a list of example implementations of the concepts in the modules.
+
+## Example Special Abilities
+
+### Civilian Abilities
+
+**Speechcraft Expert**
+ - applies to skill checks in the context of talking
+ - e.g. persuading, charming or tricking someone, negotiating for better prices, ...
+ - once per scene you can reroll a failed skill check
+
+**Tech Expert**
+ - applies to skill checks in the context of using machinery
+ - e.g. repairing a broken engine, crafting a new weapon, ...
+ - once per scene you can reroll a failed skill check
+
+**Sportive**
+ - applies to skill checks in the context of performing sportive acts
+ - e.g. climbing a wall, running, jumping
+ - once per scene you can reroll a failed skill check
+
+**Helpful**
+ - When another player rolls a skill check, you can add one of your fitting attributes or professions to his result.
+ - Applicable only in situations which are calm enough, so for example not in fights.
+
+### Fighting Abilities
+
+**Dual Wielding**
+ - make an attack with your second weapon in your other hand right after your first attack
+ - lvl 1 attack again after you land a hit with your first weapon
+ - lvl 2 attack again after each attack with your first weapon
+
+**Long Weapon Master**
+ - make a second attack with your two handed weapon right after your first attack
+ - lvl 1 attack again after you land a hit
+ - lvl 2 attack again after each attack
+
+**Dodge Master**
+ - instead of using your armour class to determine if an attack hits you, you can choose to roll a skill check to dodge
+ - your "armour class" for that incoming hit is a skill check using the agility attribute and any plausible profession, e.g. boxer or ninja
+ - for ease of use, you can define your armour class by using 10 (base armour class) + agility + profession
