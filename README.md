@@ -1,10 +1,9 @@
 # SiRP Introduction
 
-SiRP -the Simple Role Play Game- is an experimental table top RPG, which focusses on ease of use and applicability to many different game setting.
-It consists of different modules which can be used independently of each other and may be integrated into other games as well.
-This document does not lay out complete rules for a new role playing game, instead it is ment to describe the core mechancis.
+SiRP -the Simple Role Play Game- is a collection of different modules to craft your own table top RPG in your own fantasy world.
+We aim to be as simple and versatile as possible, to allow the modules to be used in many different settings, like sci-fi or fantasy.
 
-# Moule 1: The Player Characters
+# Module 1: The Player Characters
 
 The heroes of a role play game are characters, each player controls one of them.
 The player characters have indivual skills to show what they are good and bad in.
@@ -34,21 +33,11 @@ The **hitpoints** are a measure of the characters life in combat.
 ### Special Abilities
 
 Character receive special abilities to increase their uniqueness and improve an interesting play style.
-Some fantasy races or ailiens have abilities different than humans:
+Some fantasy races or aliens have abilities different than humans:
 They might for example be able to see in the dark or breathe under water.
 Players can also invent new special abilities that fit their character or their intended play style.
 
-There are example abilities provided later in this document.
-
-#### Magic Abilities
-
-Casting magic is one of the most fascinating special abilities.
-Leveling it up can give you additional spell points and access to higher level spells.
-You can find extensive lists of spells in other sources.
-
-An alternative approach is to choose an individual spell, and leveling up makes this spell stronger.
-Your fireball would make more damage, you could teleport over a longer distance, or anything you can think of.
-A destructive spell could be treated like a weapon of the same level, see below.
+In the last chapter of this document we provide the example abilites that we currently use in our game.
 
 ### Character Creation
 
@@ -110,8 +99,9 @@ Each tier gives a weapon that many points to distribute to the four weapon stats
 
 If a weapon is a special artifact, masterly crafted or magical, it gains one point which can be added to its stats.
 If the weapon is rusty or cursed, you can subtract a point from its stats.
+Additionally a very special weapon can also receive a special ability or effect.
 
-There are example weapons provided later in the document.
+In the last chapter we provide a list of the weapons and their special abilities that are currently in our game as an example.
 
 ### Attacking with a Weapon
 
@@ -137,20 +127,6 @@ Armour can be classified into categories with different **defense** values.
 | light/soft | fabric, leather | 1 | gloves, jacket, boots |
 | heavy/hard | metal | 2 | cuirass, helmet |
 | energy based | technology or magic | 3 | shield generator, spell |
-
-## Special Abilities
-
-Much like your character, your weapon and armor can also have a special ability.
-Those abilities should refelct the nature of your equipment and be properly balanced to be special, but not game breaking.
-Here are a few examples covering different cultures and periods:
-
-| Equipment | Ability | Explanation |
-|-----------|---------|-------------|
-| Greatsword | Area Damage | An attack targets all of the oponents in front of the character at once. |
-| Blow Dart | Poison | The target looses one **hitpoint** per turn until he is treated with antipoison. |
-| Electro Maul | Paralyse | The target skips his next turn, but cannot be paralysed again before that. |
-| Cuirass | Damage Reduction | Each incomming attack deals one damage less. |
-| Musket | Smoke Shot | Shooting gives you one additional **defense** against ranged attacks until your next turn. |
 
 # Module 3: Adaptation for War Games
 
@@ -232,11 +208,12 @@ Here are some suggestions:
  - **Ripof of an Expensive Car Brands Logo** makes the ship faster
  - **Stylish Dragon Sculpture** sea dragons won't attack this ship
 
-# Example Tables
+# Collection of Examples
 
-This is a list of example implementations of the concepts in the modules.
+In this chapter we present example abilties and weapons which you can use as inspiration for your games.
+They are taken from our current game, which plays in a fantasy renaiccance Venice.
 
-## Example Special Abilities
+## Special Abilities
 
 ### Civilian Abilities
 
@@ -273,18 +250,25 @@ This is a list of example implementations of the concepts in the modules.
 
 **Dodge Master**
  - instead of using your armour class to determine if an attack hits you, you can choose to roll a skill check to dodge
- - your "armour class" for that incoming hit is a skill check using the agility attribute and any plausible profession, e.g. boxer or ninja
- - for ease of use, you can define your armour class by using 10 (base armour class) + agility + profession
+ - your "armour class" for that incoming hit is a skill check using the agility attribute and any plausible class, e.g. boxer or ninja
+ - for ease of use, you can define your armour class by using 10 (base armour class) + agility + class
 
-## Example Weapons
+## Weapons and their Special Effects
 
-| Name   | Tier | Attr | rng | acc | dmg | def |
-|--------|------|------|-----|-----|-----|-----|
-| Sickle | T2, meele | fitness | 0 | 1 | 1 | 0 |
-| Shield | T3, meele | fitness | 0 | 0 | 0 | 3 |
-| Parrying Dagger | T2, meele | fitness | 0 | 0 | 1 | 1 |
-| Halbeard | T4, meele | fitness | 1 | 0/2* | 2/0* | 1 |
-| Musket | T4, range | agility | 1 | 2 | 1 | 0 |
+| Name   | Tier | Attr | rng | acc | dmg | def | Effect |
+|--------|------|------|-----|-----|-----|-----|--------|
+| Sickle | T2, meele | fitness | 0 | 1 | 1 | 0 | - |
+| Shield | T3, meele | fitness | 0 | 0 | 0 | 3 | - |
+| Galvanic Staff | T3, meele | intelligence | 0 | 2 | 1 | 0 | Galvanic Shock |
+| Parrying Dagger | T2, meele | fitness | 0 | 0 | 1 | 1 | - |
+| Halbeard | T4, meele | fitness | 1 | 0/2* | 2/0* | 1 | Area Damage |
+| Musket | T4, range | agility | 1 | 2 | 1 | 0 | Smoke Shot |
 
 * The halbeard can be used with the axe head for a **damage** bonus and the hammer head for an **accuracy** bonus.
 * Note that shields count also as weapons. All their points go into the **defense** attribute, but attacking with them is still possible.
+
+| Effect | Explanation |
+|----- --|-------------|
+| Area Damage | An attack targets all of the oponents in front of the character at once. |
+| Galvanic Shock | An electric shock paralyzes the target, who skips his next turn, but cannot be paralysed again before that. |
+| Smoke Shot | Shooting shrouds you in a cloud of smoek and gives you one additional **defense** against ranged attacks until your next turn. |
