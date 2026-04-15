@@ -111,6 +111,8 @@ Each tier gives a weapon that many points to distribute to the four weapon stats
 If a weapon is a special artifact, masterly crafted or magical, it gains one point which can be added to its stats.
 If the weapon is rusty or cursed, you can subtract a point from its stats.
 
+There are example weapons provided later in the document.
+
 ### Attacking with a Weapon
 
 Attacking is a skill check.
@@ -121,19 +123,6 @@ agility or intelligence can be used as relevant attributes.
 
 The **accuracy** value of a given weapon is added as the equipment modifier to the above skill check formula.
 If the attack succeeds, the damage is a roll of the damage dice plus the **damage** attribute of the weapon.
-
-### Example Weapons
-
-| Name   | Tier | Attr | rng | acc | dmg | def |
-|--------|------|------|-----|-----|-----|-----|
-| Sickle | T2, meele | fitness | 0 | 1 | 1 | 0 |
-| Shield | T3, meele | fitness | 0 | 0 | 0 | 3 |
-| Parrying Dagger | T2, meele | fitness | 0 | 0 | 1 | 1 |
-| Halbeard | T4, meele | fitness | 1 | 0/2* | 2/0* | 1 |
-| Musket | T4, range | agility | 1 | 2 | 1 | 0 |
-
-* The halbeard can be used with the axe head for a **damage** bonus and the hammer head for an **accuracy** bonus.
-* Note that shields count also as weapons. All their points go into the **defense** attribute, but attacking with them is still possible.
 
 ## Armour
 
@@ -286,3 +275,16 @@ This is a list of example implementations of the concepts in the modules.
  - instead of using your armour class to determine if an attack hits you, you can choose to roll a skill check to dodge
  - your "armour class" for that incoming hit is a skill check using the agility attribute and any plausible profession, e.g. boxer or ninja
  - for ease of use, you can define your armour class by using 10 (base armour class) + agility + profession
+
+## Example Weapons
+
+| Name   | Tier | Attr | rng | acc | dmg | def |
+|--------|------|------|-----|-----|-----|-----|
+| Sickle | T2, meele | fitness | 0 | 1 | 1 | 0 |
+| Shield | T3, meele | fitness | 0 | 0 | 0 | 3 |
+| Parrying Dagger | T2, meele | fitness | 0 | 0 | 1 | 1 |
+| Halbeard | T4, meele | fitness | 1 | 0/2* | 2/0* | 1 |
+| Musket | T4, range | agility | 1 | 2 | 1 | 0 |
+
+* The halbeard can be used with the axe head for a **damage** bonus and the hammer head for an **accuracy** bonus.
+* Note that shields count also as weapons. All their points go into the **defense** attribute, but attacking with them is still possible.
