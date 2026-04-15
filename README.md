@@ -268,7 +268,7 @@ They are taken from our current game, which plays in a fantasy renaiccance Venic
 * Note that shields count also as weapons. All their points go into the **defense** attribute, but attacking with them is still possible.
 
 | Effect | Explanation |
-|----- --|-------------|
+|--------|-------------|
 | Area Damage | An attack targets all of the oponents in front of the character at once. |
 | Galvanic Shock | An electric shock paralyzes the target, who skips his next turn, but cannot be paralysed again before that. |
 | Smoke Shot | Shooting shrouds you in a cloud of smoek and gives you one additional **defense** against ranged attacks until your next turn. |
