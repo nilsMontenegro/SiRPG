@@ -10,7 +10,7 @@ The player characters have indivual skills to show what they are good and bad in
 
 ## The Character Sheet
 
-A characters skills are summarised in the character sheet, which has scores for four different **attributes**, one **class** and for **hitpoints**.
+A characters skills are summarised in the character sheet, which keeps track of scores for four different **attributes**, for a **class** and for **hitpoints**.
 
 These are a characters four **attributes**:
 
@@ -21,12 +21,7 @@ These are a characters four **attributes**:
 
 Next, a character has one **class** which the player can choose freely.
 Classes are professions like *detective* or *battlefield medic*.
-Note that there are no scores for individual skills on a character sheet, but each class implcitly covers a whole set of skills.
-
-Be as precise as possible when describing your **class** and maybe add a sentence to describe what you actually mean.
-A generic *warrior* which provieds no further explanation leaves it unlear if this person can use a sword or a laser gun,
-if he has any experience commanding troops or organizing logisitics.
-Describing your character instead as a *sword master* who fights in battles and teaches young nobility how to be knights clears up what the character can do.
+They describe the skills of your character.
 
 The **hitpoints** are a measure of the characters life in combat.
 
@@ -52,7 +47,7 @@ When the players can level up their characters, each player may improve the scor
 If he choses to improve his fitness score, also his hitpoints are increased by one.
 Then each player then adds the result of a 1D6 roll -but at least a two- to their **hitpoints**.
 
-Some special abilities can level up to grant more bonuses, so level points can be invested into those abilities.
+Some **special abilities** may also count a level to grant more bonuses, so level points can be invested into those abilities.
 
 New **classes** can be aquired at any time.
 For this, just write down the **class** you are interested in learning and give it an intitial value of zero.
@@ -60,11 +55,14 @@ You can now start to use it, intially without benefit but with the possibility t
 
 ## Using Skills
 
-To determine the success of an in game action, the player performs a **skill check**.
-He rolls a D20 and adds the score of his most relevant **attribute** and of the highest applicable **class** to the result.
-If no **class** is applicable, add zero instead.
+To determine the success of a player action, the player performs a **skill check** to receive a score.
+This score is the sum of the following numbers
+ - A roll of 1D20
+ - the most relevant **attribute** on the character sheet
+ - the **class**, if the action is part of that skill
+
 Every **skill check** has to make a reasonable assumption whether a **class** applies to the situation.
-The result has then to be greater or equal a given threshold for the action to succeed.
+For the action to succeed, the result has to be greater than a difficulty grade.
 The threshold can be either fixed for a static obstacle or an opposing skill check for a competition against another character.
 
 ### Using Equipment and the Environment
@@ -92,9 +90,9 @@ Weapons can be categorized into five tiers:
  - **Tier 4** two handed weapons: longswords, muskets, halbeards, longbows - damage dice D8
 
 Each tier gives a weapon that many points to distribute to the four weapon stats:
- - **Accuracy** Added attack bonus. Add points here if the weapon is easy to aim or can damage through armour.
+ - **Skill bonus** Added to the skill check of attacking. Add points here if the weapon is easy to aim or can damage through armour.
  - **Damage** Added damage bonus. Add points here if the weapon is sharp.
- - **Defense** Added armour class bonus. Add points here if the weapon is good to block like a shield or a parrying dagger.
+ - **Defense** Added armour class bonus. Add points here if the weapon is used for blocking like a shield or a parrying dagger.
  - **Range** Ranged weapons must add one point here. Meele weapons still can add one point too, which allows the weapon to attack even if somebody is in between the attacker and the target.
 
 If a weapon is a special artifact, masterly crafted or magical, it gains one point which can be added to its stats.
@@ -111,7 +109,7 @@ Breaking with role playing tradition, this definition also includes bows.
 If the weapons attack instead triggers without the use of force, and the user can instead focus on aiming,
 agility or intelligence can be used as relevant attributes.
 
-The **accuracy** value of a given weapon is added as the equipment modifier to the above skill check formula.
+The **skill bonus** value of a given weapon is added as the equipment modifier to the above skill check formula.
 If the attack succeeds, the damage is a roll of the damage dice plus the **damage** attribute of the weapon.
 
 ## Armour
@@ -160,7 +158,7 @@ The **unit size** is reduced by one, and the **hitpoints** are restored to the u
 
 Both oppsoing armies can have different goals to win the battle.
 
- - **Chess** Both parties control similar armies, the goal of both is to destroy the enemy king or entire army.
+ - **Chess Stand-Off** Both parties control similar armies, the goal of both is to destroy the enemy king or entire army.
  - **Escort Mission** The king of one army has to travel between two defined points. The other army has to stop him.
  - **Control Terrain** Both parties try to capture and hold some defined points. The first to control all of them wins.
 
